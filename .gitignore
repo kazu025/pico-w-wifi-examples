@@ -1,0 +1,21 @@
+# Build files
+build/
+build-*/
+
+# VSCode
+.vscode/
+
+# Wi-Fi credentials
+wifi_config.h
+
+# Binary files
+*.elf
+*.bin
+*.uf2
+*.hex
+*.dis
+*.map
+
+# Temporary files
+*.swp
+*~
